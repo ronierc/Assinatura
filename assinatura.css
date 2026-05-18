@@ -5,6 +5,18 @@
   color:#0000;
   animation:a 8s linear infinite
 }
+
+.font::before {
+  content: "";                      /* Obrigatório para o pseudo-elemento existir */
+  display: inline-block;            /* Permite definir largura e altura */
+  width: 30px;                     /* Ajuste a largura conforme necessário */
+  height: 30px;                    /* Ajuste a altura conforme necessário */
+  background-image: url('https://www.suprasys.com.br/static/img/home/fg_astronauta.png');
+  background-size: contain;         /* Garante que a imagem inteira apareça */
+  background-repeat: no-repeat;     /* Impede que a imagem se repita */
+  background-position: center;      /* Centraliza a imagem no espaço */
+}
+
 @keyframes a{
   to{
     background-position:300%
