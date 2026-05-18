@@ -1,0 +1,12 @@
+.font{
+  background:linear-gradient(90deg,#f00,#f55,#fff,#f00);
+  background-size:300%;
+  background-clip:text;
+  color:#0000;
+  animation:a 8s linear infinite
+}
+@keyframes a{
+  to{
+    background-position:300%
+  }
+}
